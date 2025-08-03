@@ -1,0 +1,27 @@
+task_system/
+├── src/
+│   ├── common/
+│   │   ├── SystemError.h
+│   │   ├── IPCUtils.h
+│   │   ├── IPCUtils.cpp
+│   │   ├── Task.h
+│   │   └── Task.cpp
+│   ├── producer/
+│   │   ├── Producer.h
+│   │   ├── Producer.cpp
+│   │   └── main_producer.cpp
+│   ├── queue_manager/
+│   │   ├── TaskQueue.h
+│   │   ├── TaskQueue.cpp
+│   │   ├── QueueManager.h
+│   │   ├── QueueManager.cpp
+│   │   └── main_queue_manager.cpp
+│   └── worker/
+│       ├── Worker.h
+│       ├── Worker.cpp
+│       └── main_worker.cpp
+├── build/          # Directory for intermediate object files
+├── bin/            # Directory for compiled executables
+├── include/        # Optional: For shared headers if needed, but we'll use relative paths for now
+├── Makefile
+├── README.md
